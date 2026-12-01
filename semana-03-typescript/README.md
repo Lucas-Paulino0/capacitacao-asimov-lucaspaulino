@@ -12,14 +12,14 @@ Lista de Tarefas tipada em TypeScript, rodando no navegador, com prazos e detec�
 
 ### Onde está cada requisito
 
-| Requisito | Arquivo |
-|---|---|
-| Enums `Status` e `Prioridade`, union types (`SituacaoPrazo`, `FiltroStatus`), interfaces (`DadosTarefa`, `NovaTarefa`) e o generic `Resultado<T>` | `src/tipos.ts` |
-| Classe `Tarefa` com `public`, `private` e `readonly`, construtor privado e criação validada por `Tarefa.criar()` | `src/tarefa.ts` |
-| Módulo de utilitários com 12 funções tipadas, incluindo o generic `ordenarPor<T>()` | `src/utils.ts` |
-| Persistência no `localStorage` com validação dos dados lidos (bônus) | `src/armazenamento.ts` |
-| Interface (formulário, lista, filtros) e o generic `buscarElemento<T>()` | `src/main.ts` + `index.html` |
-| Testes unitários com Vitest (bônus) | `tests/` |
+| Requisito                                                                                                                                         | Arquivo                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| Enums `Status` e `Prioridade`, union types (`SituacaoPrazo`, `FiltroStatus`), interfaces (`DadosTarefa`, `NovaTarefa`) e o generic `Resultado<T>` | `src/tipos.ts`               |
+| Classe `Tarefa` com `public`, `private` e `readonly`, construtor privado e criação validada por `Tarefa.criar()`                                  | `src/tarefa.ts`              |
+| Módulo de utilitários com 12 funções tipadas, incluindo o generic `ordenarPor<T>()`                                                               | `src/utils.ts`               |
+| Persistência no `localStorage` com validação dos dados lidos (bônus)                                                                              | `src/armazenamento.ts`       |
+| Interface (formulário, lista, filtros) e o generic `buscarElemento<T>()`                                                                          | `src/main.ts` + `index.html` |
+| Testes unitários com Vitest (bônus)                                                                                                               | `tests/`                     |
 
 ### Tipos que protegem o código
 
@@ -74,5 +74,4 @@ O site precisa de um servidor (`npm start` ou a extensão Live Server), porque o
 ## Dificuldades encontradas
 
 - O `index.html` foi criado inicialmente dentro de `src/`, e o caminho `js/main.js` passou a apontar para um lugar que não existia. A página carregava, mas o TypeScript não rodava. Ficou claro que `src/` é só para o código-fonte e que o HTML referencia o arquivo compilado.
-- [Outra dificuldade sua]
-- [Produtividade: como você dividiu o tempo, considerando as provas]
+- Muitas provas durante essa semana
