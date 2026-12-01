@@ -1,0 +1,19 @@
+{
+  "name": "semana-03-typescript",
+  "version": "1.0.0",
+  "description": "Lista de Tarefas tipada - Semana 03 da capacitação Asimov Jr.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "serve .",
+    "test": "vitest run"
+  },
+  "author": "Lucas Paulino",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.8",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

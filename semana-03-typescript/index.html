@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lista de Tarefas tipada em TypeScript, com prazos e detecção de atraso.">
+  <title>Lista de Tarefas | Lucas Paulino</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Lista de Tarefas</h1>
+
+    <form id="form-tarefa" class="formulario" novalidate>
+      <label class="campo campo-titulo">
+        <span>Tarefa</span>
+        <input id="titulo" name="titulo" type="text" maxlength="80" placeholder="Ex.: Estudar generics" required>
+      </label>
+      <label class="campo">
+        <span>Prioridade</span>
+        <select id="prioridade" name="prioridade">
+          <option value="baixa">Baixa</option>
+          <option value="media" selected>Média</option>
+          <option value="alta">Alta</option>
+        </select>
+      </label>
+      <label class="campo">
+        <span>Prazo (opcional)</span>
+        <input id="prazo" name="prazo" type="date">
+      </label>
+      <button type="submit">Adicionar</button>
+    </form>
+    <p id="erro" class="erro" role="alert" aria-live="polite"></p>
+
+    <div class="barra">
+      <p id="resumo" class="resumo"></p>
+      <label class="campo-filtro">
+        <span>Mostrar</span>
+        <select id="filtro">
+          <option value="todas">Todas</option>
+          <option value="pendente">Pendentes</option>
+          <option value="concluida">Concluídas</option>
+          <option value="atrasadas">Atrasadas</option>
+        </select>
+      </label>
+    </div>
+
+    <ul id="lista" class="lista"></ul>
+  </main>
+</body>
+</html>

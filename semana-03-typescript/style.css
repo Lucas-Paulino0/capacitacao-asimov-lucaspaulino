@@ -1,0 +1,117 @@
+:root {
+  --cor-fundo: #f7f8fc;
+  --cor-superficie: #ffffff;
+  --cor-texto: #1f2430;
+  --cor-texto-suave: #5b6275;
+  --cor-primaria: #4f46e5;
+  --cor-borda: #e3e6ef;
+  --cor-alta: #b91c1c;
+  --cor-media: #b45309;
+  --cor-baixa: #15803d;
+  --fonte-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --raio: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--fonte-base);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.5;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+h1 { margin: 0 0 1.5rem; }
+
+.formulario {
+  display: grid;
+  gap: 0.75rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 1rem;
+}
+
+.campo { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; }
+
+input, select, button {
+  font: inherit;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+
+button[type="submit"] {
+  background: var(--cor-primaria);
+  color: #fff;
+  border: 0;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: end;
+}
+
+.erro { color: var(--cor-alta); min-height: 1.5rem; margin: 0.5rem 0; }
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.resumo { margin: 0; color: var(--cor-texto-suave); font-size: 0.9rem; }
+.campo-filtro { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; }
+
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-left: 5px solid var(--cor-media);
+  border-radius: var(--raio);
+  padding: 0.75rem;
+}
+
+.tarefa[data-prioridade="alta"] { border-left-color: var(--cor-alta); }
+.tarefa[data-prioridade="baixa"] { border-left-color: var(--cor-baixa); }
+.tarefa.atrasada { background: #fef2f2; }
+
+.tarefa input[type="checkbox"] { width: 1.2rem; height: 1.2rem; cursor: pointer; }
+
+.tarefa-conteudo { flex: 1; display: flex; flex-direction: column; gap: 0.15rem; }
+.tarefa-titulo { font-weight: 600; }
+.tarefa-detalhes { font-size: 0.85rem; color: var(--cor-texto-suave); }
+.tarefa.concluida .tarefa-titulo { text-decoration: line-through; color: var(--cor-texto-suave); }
+
+.selo {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: var(--cor-primaria);
+}
+.selo-vence-hoje { background: #fef3c7; color: #92400e; }
+.selo-atrasada { background: #fee2e2; color: var(--cor-alta); }
+
+.botao-remover { cursor: pointer; color: var(--cor-alta); }
+.vazio { color: var(--cor-texto-suave); padding: 1rem; text-align: center; }
+
+@media (min-width: 640px) {
+  .formulario { grid-template-columns: 2fr 1fr 1fr auto; align-items: end; }
+}
