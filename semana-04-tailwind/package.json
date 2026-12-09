@@ -1,0 +1,15 @@
+{
+  "name": "semana-04-tailwind",
+  "version": "1.0.0",
+  "description": "Portfólio v2 com Tailwind CSS e design system - Semana 04 da capacitação Asimov Jr.",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/output.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/output.css --watch"
+  },
+  "author": "Lucas Paulino",
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1",
+    "tailwindcss": "4.1"
+  }
+}
