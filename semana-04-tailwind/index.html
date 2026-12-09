@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Lucas Paulino, estudante de Ciência da Computação na UNIFEI. Versão 2, feita com Tailwind CSS.">
+  <title>Lucas Paulino | Portfólio</title>
+  <link rel="stylesheet" href="css/output.css">
+</head>
+<body class="bg-fundo font-sans leading-relaxed text-tinta antialiased transition-colors dark:bg-fundo-escuro dark:text-tinta-clara">
+  <header class="sticky top-0 z-10 border-b border-borda bg-superficie/90 backdrop-blur dark:border-borda-escura dark:bg-superficie-escura/90">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-5 py-3">
+      <a href="#inicio" class="font-titulo font-bold">Lucas Paulino</a>
+      <ul class="flex flex-wrap items-center gap-4 text-suave dark:text-suave-claro">
+        <li><a href="#sobre" class="transition hover:text-marca-600 dark:hover:text-marca-300">Sobre</a></li>
+        <li><a href="#habilidades" class="transition hover:text-marca-600 dark:hover:text-marca-300">Habilidades</a></li>
+        <li><a href="#projetos" class="transition hover:text-marca-600 dark:hover:text-marca-300">Projetos</a></li>
+        <li><a href="#contato" class="transition hover:text-marca-600 dark:hover:text-marca-300">Contato</a></li>
+        <li><a href="design-system.html" class="transition hover:text-marca-600 dark:hover:text-marca-300">Design system</a></li>
+      </ul>
+      <label class="flex size-9 cursor-pointer items-center justify-center rounded-full border border-borda bg-fundo has-focus-visible:outline-3 has-focus-visible:outline-marca-500 dark:border-borda-escura dark:bg-fundo-escuro">
+        <input type="checkbox" id="tema" class="sr-only">
+        <span aria-hidden="true" class="dark:hidden">🌙</span>
+        <span aria-hidden="true" class="hidden dark:inline">☀️</span>
+        <span class="sr-only">Alternar entre tema claro e escuro</span>
+      </label>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="mx-auto max-w-5xl scroll-mt-16 px-5 pt-20 pb-16 md:pt-28">
+      <span class="badge badge-alerta mb-4">Trainee Desktop · Asimov Jr. 2026.2</span>
+      <h1 class="font-titulo text-4xl leading-tight font-extrabold tracking-tight md:text-6xl">
+        Lucas Paulino
+      </h1>
+      <p class="mt-4 max-w-2xl text-lg text-suave dark:text-suave-claro">
+        Estudante de Ciência da Computação na UNIFEI, construindo ferramentas que resolvem problemas reais.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#projetos" class="btn btn-primario">Ver projetos</a>
+        <a href="#contato" class="btn btn-contorno">Falar comigo</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="mx-auto max-w-5xl scroll-mt-16 px-5 py-secao">
+      <h2 class="titulo-secao">Sobre mim</h2>
+      <div class="flex flex-col gap-6 md:flex-row md:items-start md:gap-10">
+        <img src="img/image.png" alt="Foto de Lucas Paulino" width="300" height="300" class="size-40 shrink-0 rounded-full object-cover ring-4 ring-marca-100 dark:ring-marca-700">
+        <div class="max-w-2xl space-y-4">
+          <p>Sou estudante de Ciência da Computação na UNIFEI (4º período) e programo desde criança, quando comecei criando bots para Discord e participando de maratonas de programação.</p>
+          <p>Gosto de construir ferramentas que resolvem problemas reais, como um sistema de compra de fichas para o Restaurante Universitário e uma extensão de navegador que sincroniza minhas leituras com o AniList.</p>
+          <p>Ainda estou explorando áreas, com interesse especial em Redes de Computadores, e hoje sou trainee da área de Desktop na capacitação 2026.2 da Asimov Jr.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="mx-auto max-w-5xl scroll-mt-16 px-5 py-secao">
+      <h2 class="titulo-secao">Habilidades</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="card">
+          <h3 class="mb-3 font-semibold">Linguagens</h3>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">Python</li><li class="badge">C</li><li class="badge">C++</li><li class="badge">JavaScript</li><li class="badge">TypeScript</li><li class="badge">PHP</li><li class="badge">Java</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 font-semibold">Web</h3>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">HTML</li><li class="badge">CSS</li><li class="badge">Tailwind CSS</li><li class="badge">React.js</li><li class="badge">Node.js</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 font-semibold">Banco de dados</h3>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">MySQL</li><li class="badge">PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 font-semibold">Integrações</h3>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">APIs REST</li><li class="badge">GraphQL</li><li class="badge">Mercado Pago (webhooks)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 font-semibold">Ferramentas</h3>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">Git</li><li class="badge">GitHub</li><li class="badge">GitHub Actions</li><li class="badge">Vitest</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 font-semibold">Fundamentos</h3>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">Algoritmos</li><li class="badge">Estruturas de Dados</li><li class="badge">Grafos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="mx-auto max-w-5xl scroll-mt-16 px-5 py-secao">
+      <h2 class="titulo-secao">Projetos</h2>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+        <article class="card card-interativo flex flex-col gap-3">
+          <button type="button" popovertarget="img-anilist" aria-label="Ampliar imagem da NexusToons Sync" class="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-3 focus-visible:outline-marca-500">
+            <img src="img/projeto-anilist.webp" alt="Painel da extensão NexusToons Sync conectado ao AniList, com sincronização automática ativada e lista de títulos para vínculo manual" width="962" height="694" loading="lazy" class="aspect-16/10 w-full object-cover object-top">
+          </button>
+          <div id="img-anilist" popover class="m-auto max-h-[95vh] max-w-[95vw] overflow-visible bg-transparent p-0 backdrop:bg-black/80">
+            <img src="img/projeto-anilist.webp" alt="Painel da extensão NexusToons Sync conectado ao AniList, com sincronização automática ativada e lista de títulos para vínculo manual" width="962" height="694" class="h-auto max-h-[90vh] w-auto max-w-[95vw] rounded-lg">
+            <button type="button" popovertarget="img-anilist" popovertargetaction="hide" aria-label="Fechar imagem" class="absolute top-2 right-2 size-10 cursor-pointer rounded-full bg-black/60 text-2xl text-white">×</button>
+          </div>
+          <h3 class="font-titulo text-lg font-bold">NexusToons Sync</h3>
+          <p class="text-suave dark:text-suave-claro">Extensão de navegador que detecta o fim de cada capítulo lido e registra o progresso no AniList automaticamente. Quando um título tem nome diferente entre idiomas, permite o vínculo manual.</p>
+          <ul class="mt-auto flex flex-wrap gap-2">
+            <li class="badge">JavaScript</li><li class="badge">HTML/CSS</li><li class="badge">API GraphQL do AniList</li>
+          </ul>
+        </article>
+
+        <article class="card card-interativo flex flex-col gap-3">
+          <button type="button" popovertarget="img-ru" aria-label="Ampliar imagem do sistema de fichas do RU" class="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-3 focus-visible:outline-marca-500">
+            <img src="img/projeto-ru.webp" alt="Protótipo da tela de compra de fichas do RU, com saldo, cardápio da semana e confirmação de compra" width="1599" height="899" loading="lazy" class="aspect-16/10 w-full object-cover object-top">
+          </button>
+          <div id="img-ru" popover class="m-auto max-h-[95vh] max-w-[95vw] overflow-visible bg-transparent p-0 backdrop:bg-black/80">
+            <img src="img/projeto-ru.webp" alt="Protótipo da tela de compra de fichas do RU, com saldo, cardápio da semana e confirmação de compra" width="1599" height="899" class="h-auto max-h-[90vh] w-auto max-w-[95vw] rounded-lg">
+            <button type="button" popovertarget="img-ru" popovertargetaction="hide" aria-label="Fechar imagem" class="absolute top-2 right-2 size-10 cursor-pointer rounded-full bg-black/60 text-2xl text-white">×</button>
+          </div>
+          <h3 class="font-titulo text-lg font-bold">Fichas do RU <span class="badge badge-alerta align-middle">Em desenvolvimento</span></h3>
+          <p class="text-suave dark:text-suave-claro">Sistema de compra de fichas para o Restaurante Universitário, com pagamento pelo Mercado Pago e confirmação automática via webhook. Imagem do protótipo da interface.</p>
+          <ul class="mt-auto flex flex-wrap gap-2">
+            <li class="badge">PHP</li><li class="badge">MySQL</li><li class="badge">Mercado Pago (webhooks)</li>
+          </ul>
+        </article>
+
+        <article class="card card-interativo flex flex-col gap-3">
+          <button type="button" popovertarget="img-civilcore" aria-label="Ampliar imagem do mod CivilCore" class="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-3 focus-visible:outline-marca-500">
+            <img src="img/projeto-civilcore.webp" alt="Conceito da interface do Mural de Comércio do mod CivilCore, com abas de compras, vendas e serviços e uma lista de anúncios entre jogadores" width="1600" height="1000" loading="lazy" class="aspect-16/10 w-full object-cover object-top">
+          </button>
+          <div id="img-civilcore" popover class="m-auto max-h-[95vh] max-w-[95vw] overflow-visible bg-transparent p-0 backdrop:bg-black/80">
+            <img src="img/projeto-civilcore.webp" alt="Conceito da interface do Mural de Comércio do mod CivilCore, com abas de compras, vendas e serviços e uma lista de anúncios entre jogadores" width="1600" height="1000" class="h-auto max-h-[90vh] w-auto max-w-[95vw] rounded-lg">
+            <button type="button" popovertarget="img-civilcore" popovertargetaction="hide" aria-label="Fechar imagem" class="absolute top-2 right-2 size-10 cursor-pointer rounded-full bg-black/60 text-2xl text-white">×</button>
+          </div>
+          <h3 class="font-titulo text-lg font-bold">CivilCore <span class="badge badge-alerta align-middle">Em desenvolvimento</span></h3>
+          <p class="text-suave dark:text-suave-claro">Mod de civilização para Minecraft que adiciona um Mural de Comércio: jogadores publicam pedidos de compra, ofertas de venda e serviços, negociam propostas e registram contratos assinados num item próprio. Imagem do conceito da interface.</p>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">Java</li><li class="badge">NeoForge 1.21.1</li><li class="badge">Multiplayer</li>
+          </ul>
+          <a href="https://github.com/Lucas-Paulino0/CivilCore" target="_blank" rel="noopener noreferrer" class="btn btn-contorno mt-auto">Ver no GitHub</a>
+        </article>
+
+        <article class="card card-interativo flex flex-col gap-3">
+          <h3 class="font-titulo text-lg font-bold">Lista de Tarefas tipada</h3>
+          <p class="text-suave dark:text-suave-claro">Lista de tarefas em TypeScript com prazos e detecção automática de atraso, persistência no localStorage validada por type guards e 19 testes com Vitest. Feita na Semana 3 da capacitação.</p>
+          <ul class="flex flex-wrap gap-2">
+            <li class="badge">TypeScript</li><li class="badge">Vitest</li><li class="badge">localStorage</li>
+          </ul>
+          <a href="../semana-03-typescript/" class="btn btn-contorno mt-auto">Abrir projeto</a>
+        </article>
+
+        <article class="card flex flex-col items-center justify-center gap-2 border-2 border-dashed bg-transparent text-center text-suave dark:bg-transparent dark:text-suave-claro">
+          <h3 class="font-titulo text-lg font-bold">Próximo projeto</h3>
+          <p>Em breve: o Gerenciador de Tarefas em Angular, que vai reaproveitar este design system.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contato" class="mx-auto max-w-5xl scroll-mt-16 px-5 py-secao">
+      <h2 class="titulo-secao">Contato</h2>
+      <div class="grid gap-8 md:grid-cols-2">
+        <div class="space-y-4">
+          <p class="text-suave dark:text-suave-claro">Quer conversar sobre um projeto, uma vaga ou a capacitação? Escreva pelo formulário ou use um dos canais abaixo.</p>
+          <ul class="flex flex-wrap gap-3">
+            <li><a href="mailto:lucas.paulino07777@gmail.com" class="btn btn-contorno">E-mail</a></li>
+            <li><a href="https://www.linkedin.com/in/lucas-paulino-842162367/" target="_blank" rel="noopener noreferrer" class="btn btn-contorno">LinkedIn</a></li>
+            <li><a href="https://github.com/Lucas-Paulino0" target="_blank" rel="noopener noreferrer" class="btn btn-contorno">GitHub</a></li>
+          </ul>
+        </div>
+        <!-- Sem backend: o formulário abre o programa de e-mail com assunto e mensagem preenchidos -->
+        <form action="mailto:lucas.paulino07777@gmail.com" method="get" class="card space-y-4">
+          <div>
+            <label for="assunto" class="rotulo">Assunto</label>
+            <input id="assunto" name="subject" type="text" required placeholder="Ex.: Proposta de projeto" class="input">
+          </div>
+          <div>
+            <label for="mensagem" class="rotulo">Mensagem</label>
+            <textarea id="mensagem" name="body" rows="4" required placeholder="Escreva sua mensagem" class="input"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primario w-full">Abrir no e-mail</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-borda px-5 py-8 text-center text-sm text-suave dark:border-borda-escura dark:text-suave-claro">
+    <p>&copy; 2026 Lucas Paulino · <a href="design-system.html" class="underline hover:text-marca-600 dark:hover:text-marca-300">Design system</a> · <a href="../semana-02-html-css/" class="underline hover:text-marca-600 dark:hover:text-marca-300">Versão 1 (HTML e CSS)</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* ========== Tema (design system) ==========
+   Cada variável aqui vira classes do Tailwind:
+   --color-marca-600 → bg-marca-600, text-marca-600, border-marca-600...
+   --font-titulo → font-titulo
+   --spacing-secao → py-secao, mt-secao... */
+@theme {
+  /* Paleta da marca (índigo) */
+  --color-marca-50: #eef2ff;
+  --color-marca-100: #e0e7ff;
+  --color-marca-300: #a5b4fc;
+  --color-marca-400: #818cf8;
+  --color-marca-500: #6366f1;
+  --color-marca-600: #4f46e5;
+  --color-marca-700: #4338ca;
+
+  /* Neutros: fundo, superfícies, texto e bordas */
+  --color-fundo: #f7f8fc;
+  --color-superficie: #ffffff;
+  --color-tinta: #1f2430;
+  --color-suave: #5b6275;
+  --color-borda: #e3e6ef;
+
+  --color-fundo-escuro: #12141c;
+  --color-superficie-escura: #1b1e29;
+  --color-tinta-clara: #e6e8ef;
+  --color-suave-claro: #a4abbd;
+  --color-borda-escura: #2c3040;
+
+  /* Cor de destaque para selos "em desenvolvimento" */
+  --color-alerta-100: #fef3c7;
+  --color-alerta-800: #92400e;
+  --color-alerta-300: #fcd34d;
+  --color-alerta-950: #3b2a0a;
+
+  /* Tipografia */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-titulo: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  /* Espaçamentos próprios */
+  --spacing-secao: 5rem;
+  --spacing-card: 1.25rem;
+
+  /* Raio padrão dos componentes */
+  --radius-componente: 0.75rem;
+}
+
+/* ========== Modo escuro com o prefixo dark: ==========
+   O dark: segue o tema do sistema, e o botão (checkbox #tema) inverte esse tema.
+   Sistema escuro + botão desmarcado → escuro.
+   Sistema claro + botão marcado → escuro. */
+@custom-variant dark {
+  @media (prefers-color-scheme: dark) {
+    &:where(html:not(:has(#tema:checked)), html:not(:has(#tema:checked)) *) {
+      @slot;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    &:where(html:has(#tema:checked), html:has(#tema:checked) *) {
+      @slot;
+    }
+  }
+}
+
+/* ========== Componentes padronizados ==========
+   Classes que se repetiriam em vários lugares viram um componente com @apply.
+   O resto continua com utilitários direto no HTML. */
+@layer components {
+  /* Botão */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-componente px-5 py-2.5 font-semibold transition
+      focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-marca-500
+      motion-reduce:transition-none;
+  }
+  .btn-primario {
+    @apply bg-marca-600 text-white hover:-translate-y-0.5 hover:bg-marca-700
+      dark:bg-marca-400 dark:text-fundo-escuro dark:hover:bg-marca-300;
+  }
+  .btn-contorno {
+    @apply border border-borda bg-superficie text-marca-600 hover:border-marca-400
+      dark:border-borda-escura dark:bg-superficie-escura dark:text-marca-300 dark:hover:border-marca-400;
+  }
+
+  /* Card */
+  .card {
+    @apply rounded-componente border border-borda bg-superficie p-card
+      dark:border-borda-escura dark:bg-superficie-escura;
+  }
+  .card-interativo {
+    @apply transition hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+  }
+
+  /* Input */
+  .input {
+    @apply w-full rounded-componente border border-borda bg-superficie px-3.5 py-2.5 text-tinta placeholder:text-suave
+      focus:border-marca-500 focus:outline-3 focus:outline-marca-500/30
+      dark:border-borda-escura dark:bg-fundo-escuro dark:text-tinta-clara dark:placeholder:text-suave-claro;
+  }
+  .rotulo {
+    @apply mb-1.5 block text-sm font-medium;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-block rounded-md border border-borda bg-fundo px-2.5 py-0.5 font-mono text-sm
+      dark:border-borda-escura dark:bg-fundo-escuro;
+  }
+  .badge-alerta {
+    @apply rounded-full border-transparent bg-alerta-100 font-sans text-xs font-semibold text-alerta-800
+      dark:bg-alerta-950 dark:text-alerta-300;
+  }
+
+  /* Título de seção */
+  .titulo-secao {
+    @apply mb-6 font-titulo text-3xl font-bold tracking-tight;
+  }
+}
+
+/* Rolagem suave, desligada para quem prefere menos movimento */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
