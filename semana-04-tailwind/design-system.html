@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Design system do portfólio de Lucas Paulino: cores, tipografia, espaçamentos e componentes em Tailwind CSS.">
+  <title>Design system | Lucas Paulino</title>
+  <link rel="stylesheet" href="css/output.css">
+</head>
+<body class="bg-fundo font-sans leading-relaxed text-tinta antialiased transition-colors dark:bg-fundo-escuro dark:text-tinta-clara">
+  <header class="sticky top-0 z-10 border-b border-borda bg-superficie/90 backdrop-blur dark:border-borda-escura dark:bg-superficie-escura/90">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-5 py-3">
+      <a href="index.html" class="font-titulo font-bold">← Portfólio</a>
+      <ul class="flex flex-wrap items-center gap-4 text-suave dark:text-suave-claro">
+        <li><a href="#cores" class="transition hover:text-marca-600 dark:hover:text-marca-300">Cores</a></li>
+        <li><a href="#tipografia" class="transition hover:text-marca-600 dark:hover:text-marca-300">Tipografia</a></li>
+        <li><a href="#espacamentos" class="transition hover:text-marca-600 dark:hover:text-marca-300">Espaçamentos</a></li>
+        <li><a href="#componentes" class="transition hover:text-marca-600 dark:hover:text-marca-300">Componentes</a></li>
+      </ul>
+      <label class="flex size-9 cursor-pointer items-center justify-center rounded-full border border-borda bg-fundo has-focus-visible:outline-3 has-focus-visible:outline-marca-500 dark:border-borda-escura dark:bg-fundo-escuro">
+        <input type="checkbox" id="tema" class="sr-only">
+        <span aria-hidden="true" class="dark:hidden">🌙</span>
+        <span aria-hidden="true" class="hidden dark:inline">☀️</span>
+        <span class="sr-only">Alternar entre tema claro e escuro</span>
+      </label>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-5 pb-secao">
+    <section class="pt-16 pb-8">
+      <h1 class="font-titulo text-4xl font-extrabold tracking-tight md:text-5xl">Design system</h1>
+      <p class="mt-3 max-w-2xl text-lg text-suave dark:text-suave-claro">
+        Os tokens e componentes do portfólio. Os tokens ficam no bloco <code class="badge">@theme</code> de <code class="badge">src/input.css</code>, e os componentes, em <code class="badge">@layer components</code>. Este é o mesmo sistema que vai ser reutilizado no Gerenciador de Tarefas em Angular.
+      </p>
+    </section>
+
+    <section id="cores" class="scroll-mt-16 py-10">
+      <h2 class="titulo-secao">Cores</h2>
+
+      <h3 class="mb-3 font-semibold">Marca</h3>
+      <div class="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+        <div><div class="h-16 rounded-componente border border-borda bg-marca-50 dark:border-borda-escura"></div><p class="mt-1 font-mono text-xs">marca-50</p></div>
+        <div><div class="h-16 rounded-componente bg-marca-100"></div><p class="mt-1 font-mono text-xs">marca-100</p></div>
+        <div><div class="h-16 rounded-componente bg-marca-300"></div><p class="mt-1 font-mono text-xs">marca-300</p></div>
+        <div><div class="h-16 rounded-componente bg-marca-400"></div><p class="mt-1 font-mono text-xs">marca-400</p></div>
+        <div><div class="h-16 rounded-componente bg-marca-500"></div><p class="mt-1 font-mono text-xs">marca-500</p></div>
+        <div><div class="h-16 rounded-componente bg-marca-600"></div><p class="mt-1 font-mono text-xs">marca-600</p></div>
+        <div><div class="h-16 rounded-componente bg-marca-700"></div><p class="mt-1 font-mono text-xs">marca-700</p></div>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <div>
+          <h3 class="mb-3 font-semibold">Neutros (tema claro)</h3>
+          <div class="grid grid-cols-3 gap-3">
+            <div><div class="h-14 rounded-componente border border-borda bg-fundo"></div><p class="mt-1 font-mono text-xs">fundo</p></div>
+            <div><div class="h-14 rounded-componente border border-borda bg-superficie"></div><p class="mt-1 font-mono text-xs">superficie</p></div>
+            <div><div class="h-14 rounded-componente border border-borda bg-borda"></div><p class="mt-1 font-mono text-xs">borda</p></div>
+            <div><div class="h-14 rounded-componente bg-suave"></div><p class="mt-1 font-mono text-xs">suave</p></div>
+            <div><div class="h-14 rounded-componente bg-tinta"></div><p class="mt-1 font-mono text-xs">tinta</p></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="mb-3 font-semibold">Neutros (tema escuro)</h3>
+          <div class="grid grid-cols-3 gap-3">
+            <div><div class="h-14 rounded-componente border border-borda-escura bg-fundo-escuro"></div><p class="mt-1 font-mono text-xs">fundo-escuro</p></div>
+            <div><div class="h-14 rounded-componente border border-borda-escura bg-superficie-escura"></div><p class="mt-1 font-mono text-xs">superficie-escura</p></div>
+            <div><div class="h-14 rounded-componente bg-borda-escura"></div><p class="mt-1 font-mono text-xs">borda-escura</p></div>
+            <div><div class="h-14 rounded-componente bg-suave-claro"></div><p class="mt-1 font-mono text-xs">suave-claro</p></div>
+            <div><div class="h-14 rounded-componente border border-borda bg-tinta-clara"></div><p class="mt-1 font-mono text-xs">tinta-clara</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tipografia" class="scroll-mt-16 py-10">
+      <h2 class="titulo-secao">Tipografia</h2>
+      <div class="card space-y-5">
+        <div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">font-titulo · text-5xl · font-extrabold</p>
+          <p class="font-titulo text-5xl font-extrabold tracking-tight">Título principal</p>
+        </div>
+        <div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">.titulo-secao (font-titulo · text-3xl · font-bold)</p>
+          <p class="font-titulo text-3xl font-bold tracking-tight">Título de seção</p>
+        </div>
+        <div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">font-titulo · text-lg · font-bold</p>
+          <p class="font-titulo text-lg font-bold">Título de card</p>
+        </div>
+        <div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">font-sans · text-base</p>
+          <p>Texto corrido, usado nos parágrafos do site, com altura de linha confortável para leitura.</p>
+        </div>
+        <div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">font-sans · text-suave</p>
+          <p class="text-suave dark:text-suave-claro">Texto secundário, para descrições e informações de apoio.</p>
+        </div>
+        <div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">font-mono · text-sm</p>
+          <p class="font-mono text-sm">Tags de tecnologia e trechos de código</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="espacamentos" class="scroll-mt-16 py-10">
+      <h2 class="titulo-secao">Espaçamentos e raio</h2>
+      <div class="card space-y-4">
+        <div class="flex items-center gap-4">
+          <div class="h-6 w-card rounded bg-marca-400"></div>
+          <p><code class="badge">card</code> 1.25rem: espaço interno dos cards (<code class="badge">p-card</code>)</p>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="h-6 w-secao rounded bg-marca-600"></div>
+          <p><code class="badge">secao</code> 5rem: espaço vertical entre seções (<code class="badge">py-secao</code>)</p>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="size-12 rounded-componente border-2 border-marca-500"></div>
+          <p><code class="badge">componente</code> 0.75rem: raio de botões, cards e inputs (<code class="badge">rounded-componente</code>)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="componentes" class="scroll-mt-16 py-10">
+      <h2 class="titulo-secao">Componentes</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="card space-y-4">
+          <h3 class="font-semibold">Botão</h3>
+          <div class="flex flex-wrap gap-3">
+            <button type="button" class="btn btn-primario">Primário</button>
+            <button type="button" class="btn btn-contorno">Contorno</button>
+          </div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">.btn + .btn-primario | .btn-contorno</p>
+        </div>
+
+        <div class="card space-y-4">
+          <h3 class="font-semibold">Badge</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="badge">TypeScript</span>
+            <span class="badge badge-alerta">Em desenvolvimento</span>
+          </div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">.badge | .badge + .badge-alerta</p>
+        </div>
+
+        <div class="card space-y-4">
+          <h3 class="font-semibold">Input</h3>
+          <div>
+            <label for="exemplo" class="rotulo">Rótulo</label>
+            <input id="exemplo" type="text" placeholder="Texto de exemplo" class="input">
+          </div>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">.rotulo + .input (também em textarea)</p>
+        </div>
+
+        <div class="card card-interativo space-y-2">
+          <h3 class="font-semibold">Card</h3>
+          <p class="text-suave dark:text-suave-claro">Superfície com borda e espaço interno padrão. Com <code class="badge">.card-interativo</code>, sobe e ganha sombra ao passar o mouse.</p>
+          <p class="font-mono text-xs text-suave dark:text-suave-claro">.card | .card + .card-interativo</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-borda px-5 py-8 text-center text-sm text-suave dark:border-borda-escura dark:text-suave-claro">
+    <p>&copy; 2026 Lucas Paulino · <a href="index.html" class="underline hover:text-marca-600 dark:hover:text-marca-300">Voltar ao portfólio</a></p>
+  </footer>
+</body>
+</html>
